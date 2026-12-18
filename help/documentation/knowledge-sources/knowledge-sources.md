@@ -1,13 +1,12 @@
 ---
 title: Creación y administración de fuentes de conocimiento para Brand Concierge
 description: Obtenga información sobre cómo crear AEM Sites, vínculos a sitios web y fuentes de conocimiento de catálogos de productos para Brand Concierge, monitorizar el estado de procesamiento y resolver problemas de rastrea.
-hide: true
 product_v2:
   - id: b6ee73fe-bdc6-47d9-99a2-80194514dd40
     internal-label: Brand Concierge
-source-git-commit: 3ca4b47d82dc8992903da3f48062c5fb76c7e6be
+source-git-commit: 79bc10f81631c3a1bc6a99f5c0aa63b4aade8e5e
 workflow-type: tm+mt
-source-wordcount: '856'
+source-wordcount: '984'
 ht-degree: 1%
 ---
 
@@ -15,7 +14,7 @@ ht-degree: 1%
 
 Una fuente de conocimientos es el contenido que un conserje puede utilizar para responder a las preguntas de los visitantes. Todos los conserjes necesitan al menos una fuente de conocimientos configurada. Las fuentes de conocimiento se crean de forma independiente y se pueden reutilizar en varios conserjes.
 
-Un conserje responde a las preguntas utilizando únicamente sus fuentes de conocimiento configuradas. No responde desde el conocimiento general del mundo.
+Brand Concierge utiliza IA generativa para componer respuestas a preguntas del visitante desde las fuentes de conocimiento configuradas del conserje. No responde desde el conocimiento general del mundo. Las fuentes configuradas proporcionan información para las respuestas; no definen una secuencia de comandos fija. Por ejemplo, la inclusión de contenido de preguntas frecuentes en una fuente de conocimientos no garantiza que el conserje repita una respuesta de pregunta frecuente palabra por palabra.
 
 >[!NOTE]
 >
@@ -39,10 +38,10 @@ Brand Concierge admite los siguientes tipos de fuentes de conocimientos:
 
 Utilice una fuente de conocimiento de AEM Sites cuando el cliente ya utilice AEM Sites as a Cloud Service con la inteligencia artificial aplicada al contenido habilitada.
 
-1. Seleccione **Generar conocimiento en Source**.
+1. Select **Generar conocimiento en Source**.
 1. Elija **AEM Sites** y seleccione **Continuar**.
 1. Introduzca un nombre y una descripción para la fuente de conocimientos. Por ejemplo, use `My main website` como nombre.
-1. Seleccione un índice de inteligencia artificial aplicada al contenido existente de la lista. La lista se rellena desde la instancia de AEM Sites as a Cloud Service.
+1. Select muestra un índice de IA de contenido existente en la lista. La lista se rellena desde la instancia de AEM Sites as a Cloud Service.
 1. Seleccione **Guardar**.
 
 Esta integración nativa hace que el contenido de AEM Sites actualizado esté disponible para Brand Concierge automáticamente. No es necesario rastrear ni actualizar por separado.
@@ -51,7 +50,7 @@ Esta integración nativa hace que el contenido de AEM Sites actualizado esté di
 
 Utilice una fuente de conocimiento de vínculos a sitios web para un sitio web rastreable. Esta opción funciona para sitios web creados en cualquier plataforma y es la opción recomendada para la mayoría de los usuarios nuevos.
 
-1. Seleccione **Generar conocimiento en Source**.
+1. Select **Generar conocimiento en Source**.
 1. Elija **Vínculos al sitio web** y seleccione **Continuar**.
 1. Introduzca un nombre para la fuente de conocimientos.
 1. Añada las fuentes de contenido mediante uno de los métodos siguientes:
@@ -61,9 +60,11 @@ Utilice una fuente de conocimiento de vínculos a sitios web para un sitio web r
    - **Carga de CSV:** Descargue el archivo de muestra, agregue las direcciones URL y cargue el archivo CSV completado.
 
 1. (Opcional) Programe una frecuencia de actualización, como semanal en un día y hora especificados, para mantener la fuente de conocimiento actualizada a medida que cambie el sitio web.
-1. Seleccione **Agregar** o **Crear**.
+1. Select **Add** o **Create**.
 
-El sistema rastrea las direcciones URL especificadas y crea una secuencia de comandos del contenido para crear la fuente de conocimiento.
+Al crear una fuente de conocimiento de vínculos a sitios web en Brand Concierge, el sistema rastrea las direcciones URL que se proporcionan de forma individual, en un archivo CSV o a través de un mapa del sitio, y utiliza su contenido para crear la fuente de conocimiento. Las direcciones URL proporcionadas pueden apuntar a páginas web o documentos de PDF.
+
+Vínculos a sitios web no sigue automáticamente todos los vínculos de una página proporcionada para introducir el sitio web completo. Por ejemplo, añadir una dirección URL de página no incluye una PDF simplemente porque la página está vinculada a ella. Para incluir ese documento, añada su URL de PDF individualmente, en el archivo CSV o a través del mapa del sitio.
 
 >[!TIP]
 >
@@ -75,10 +76,10 @@ Utilice una fuente de conocimiento de catálogo de productos para clientes con u
 
 Cuando una respuesta de conserjería hace referencia a un producto, el catálogo de productos puede proporcionar un vínculo profundo a la página del producto y habilitar una tarjeta de producto. Una tarjeta de producto puede incluir una imagen, un título, una descripción y uno o dos botones.
 
-1. Seleccione **Generar conocimiento en Source**.
+1. Select **Generar conocimiento en Source**.
 1. Elija **Catálogo de productos** y seleccione **Continuar**.
 1. Introduzca un nombre para la fuente de conocimientos. Por ejemplo, use `My product catalog - US region` como nombre.
-1. Seleccione un esquema. El esquema define qué campos de producto (como imagen, título, descripción y botones) se muestran y dónde se vinculan los botones.
+1. Select crea un esquema. El esquema define qué campos de producto (como imagen, título, descripción y botones) se muestran y dónde se vinculan los botones.
 1. Descargue la hoja de cálculo de muestra para el esquema seleccionado.
 1. Añada los datos del producto a la hoja de cálculo y cárguelos.
 1. Seleccione **Guardar**.
@@ -91,7 +92,7 @@ Cada fuente de conocimiento muestra un estado de procesamiento.
 
 | Estado | Significado |
 | --- | --- |
-| En progreso | La fuente de conocimientos se está procesando actualmente. |
+| En curso | La fuente de conocimientos se está procesando actualmente. |
 | Correcto | La fuente de conocimiento está completamente procesada y lista para usarse. |
 | Programado | La fuente de conocimiento se procesará en un momento programado futuro. |
 | Éxito parcial | Algunas páginas se procesaron correctamente y otras no. |
@@ -110,7 +111,7 @@ La página de detalles de la fuente de conocimiento proporciona información com
 Si una fuente de conocimiento muestra un estado de éxito parcial, utilice el informe de problemas para identificar las direcciones URL que no se han podido procesar.
 
 1. Abra la página de detalles de la fuente de conocimientos.
-1. Seleccione **Solucionar problemas** para descargar un archivo que contenga direcciones URL rotas o que no se hayan podido eliminar, junto con los detalles del error.
+1. Select **Solucionar problemas** para descargar un archivo que contiene direcciones URL dañadas o que no se pudieron eliminar, junto con los detalles del error.
 1. Corrija las direcciones URL no válidas o elimínelas de la lista de origen.
 1. Cargue de nuevo la lista de direcciones URL corregidas, si corresponde.
 1. Solicite el reprocesamiento para añadir el contenido corregido a la fuente de conocimientos.
