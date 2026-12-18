@@ -5,9 +5,9 @@ toc: true
 product_v2:
   - id: b6ee73fe-bdc6-47d9-99a2-80194514dd40
     internal-label: Brand Concierge
-source-git-commit: 91cbec8d6f4e4800e3bdc8c8f60bfe9ed168a963
+source-git-commit: 79bc10f81631c3a1bc6a99f5c0aa63b4aade8e5e
 workflow-type: tm+mt
-source-wordcount: '1702'
+source-wordcount: '1955'
 ht-degree: 1%
 ---
 
@@ -42,7 +42,7 @@ La creación de un conserje a partir de una sola URL de sitio web es el punto de
 
 1. Espere a que el sistema aplique la configuración de línea base. El sistema también crea un estilo visual predeterminado con colores y fuentes extraídas del sitio web y activa habilidades de línea de base e integraciones, como una habilidad general de pregunta y respuesta conectada al contenido del sitio web.
 
-1. Pruebe el conserje en la vista previa. Las vistas para escritorio y móvil están disponibles. Seleccione **Nuevo** para reiniciar una conversación de prueba.
+1. Pruebe el conserje en la vista previa. Las vistas para escritorio y móvil están disponibles. Select **Nuevo** para reiniciar una conversación de prueba.
 
 >[!IMPORTANT]
 >
@@ -69,7 +69,7 @@ Una integración puede servir para varias habilidades, y una habilidad puede uti
 
 ## Configuración de integraciones
 
-Seleccione **Examinar integraciones** para ver el catálogo de integraciones disponible.
+Select **Examinar integraciones** para ver el catálogo de integraciones disponible.
 
 | Integración | Objetivo | Notas |
 |---|---|---|
@@ -99,7 +99,7 @@ Puede agregar más de una instancia de la misma integración, como instancias qu
 
 ## Configurar aptitudes
 
-Las habilidades determinan lo que un conserje puede hacer por los visitantes. Seleccione **Examinar aptitudes** para ver el catálogo de aptitudes disponible.
+Las habilidades determinan lo que un conserje puede hacer por los visitantes. Select **Examinar aptitudes** para ver el catálogo de aptitudes disponible.
 
 | Habilidad | Objetivo | Integración o configuración requeridas |
 |---|---|---|
@@ -119,7 +119,7 @@ Las habilidades determinan lo que un conserje puede hacer por los visitantes. Se
 
 1. Revise y edite las instrucciones de inicio de la aptitud según sea necesario.
 
-1. Seleccione **Guardar** y pruebe el cambio en la vista previa activa.
+1. Select **Guardar** y probar el cambio en la vista previa activa.
 
 >[!TIP]
 >
@@ -129,7 +129,7 @@ Las habilidades determinan lo que un conserje puede hacer por los visitantes. Se
 
 Utilice el campo de instrucciones del conserje para mantener las respuestas alineadas con las directrices de marca. Las instrucciones pueden definir:
 
-- Uso de marcas
+- Uso de marcas comerciales
 - Estructura de respuesta
 - Temas que se deben evitar
 
@@ -139,6 +139,24 @@ La misma área también incluye el siguiente contenido editable:
 
 - **Protecciones:** Comportamientos o temas que el conserje debería evitar.
 - **Sugerencias:** ideas de mensajes de seguimiento que se pueden mostrar después de una respuesta.
+
+## Mejore las respuestas mediante conversaciones y evaluaciones
+
+Use conversaciones y comentarios de visitantes para identificar dónde necesita Brand Concierge un contenido de origen más claro o instrucciones más específicas. Esto conecta la revisión continua con las herramientas de configuración y prueba de Composer.
+
+Para un conserje que ya está activo, valide los cambios en un entorno de prueba antes de aplicarlos a la producción.
+
+1. [Revise las transcripciones de las conversaciones y los comentarios](../analytics/analytics.md#review-conversation-transcripts) para comprender lo que preguntan los visitantes y dónde deben mejorarse las respuestas. Busque preguntas recurrentes, información que falte o respuestas que no sigan las instrucciones indicadas.
+
+1. Identificar si la brecha está en la información disponible para el conserje o en cómo debe responder. Actualice la [fuente de información](../knowledge-sources/knowledge-sources.md) relevante para detectar contenido que falte o que no sea preciso, o refine las instrucciones de conserjería para la estructura de respuesta, las directrices de marca y los temas que se deben evitar.
+
+1. Guarde las actualizaciones de la fuente de conocimientos y de las instrucciones en Compositor. Para guardar estos cambios no es necesario volver a implementar el código del sitio web. Permita que se complete cualquier procesamiento de fuente de conocimiento necesario antes de probar respuestas que dependan del contenido actualizado. Esta guía se aplica a los cambios de fuentes de conocimiento e instrucciones, no a los cambios en el cliente web o el código de integración.
+
+1. Pruebe los cambios guardados en la vista previa activa y utilice [conjuntos de evaluación](../evaluation/evaluation.md) para comparar las respuestas con las respuestas esperadas. Incluya preguntas representativas de las conversaciones que ha revisado y, a continuación, revise los resultados marcados y perfeccione, guarde y vuelva a probar la configuración según sea necesario.
+
+>[!TIP]
+>
+>Si su equipo tiene consultas de búsqueda del sitio disponibles, revise manualmente las consultas no identificadas para identificar la información que los visitantes necesitan y los huecos en el contenido. El representante de Select realiza consultas como preguntas de evaluación y proporciona las respuestas esperadas basadas en sus fuentes de conocimiento.
 
 ## Configuración del tono y la voz
 
@@ -160,11 +178,11 @@ La configuración de estilo visual controla el aspecto del conserje, lo que incl
 - Texto de exención de responsabilidad legal
 - Colores de tarjeta
 
-Edite la configuración en la interfaz de usuario y utilice la vista previa en directo para revisar los cambios. Seleccione **Guardar** para que los cambios sean permanentes.
+Edite la configuración en la interfaz de usuario y utilice la vista previa en directo para revisar los cambios. Select **Guardar** para que los cambios sean permanentes.
 
 ## Configuración de componentes de chat
 
-Los componentes de chat controlan los elementos individuales que los visitantes ven en la ventana de chat. Seleccione un componente en la interfaz de usuario para abrir su configuración en un panel lateral.
+Los componentes de chat controlan los elementos individuales que los visitantes ven en la ventana de chat. Select ha agregado un componente en la interfaz de usuario para abrir su configuración en un panel lateral.
 
 | Componente | Qué controla |
 |---|---|
@@ -195,7 +213,7 @@ Para ver el procedimiento completo, consulte [Chat en vivo y reserva de reunione
 
 1. [Activar chat en vivo y reserva de reuniones](../sales-handoff/configure-in-composer.md): conecta las integraciones de **[!UICONTROL Meeting Booking]** y **[!UICONTROL Live Chat]** y, a continuación, activa la habilidad de **[!UICONTROL transferencia a ventas]**.
 
-1. Seleccione **Simular** para probar la experiencia de extremo a extremo. Introduzca una pregunta de ejemplo y confirme que se dirige al flujo de aptitud y participación correcto.
+1. Select **Simulate** para probar la experiencia de extremo a extremo. Introduzca una pregunta de ejemplo y confirme que se dirige al flujo de aptitud y participación correcto.
 
 ### Comportamiento después de la implementación
 
