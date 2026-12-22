@@ -26,7 +26,7 @@ topic_v2:
     internal-label: Privacy
   - id: fd2e3797-f2ea-4b36-a9af-52acf5e90513
     internal-label: Customer profiles
-source-git-commit: 3b8de3b1e81e084333b7f6d2602494d13152780b
+source-git-commit: c1f41fdeb2783cd45dbbffcddee5880464032315
 workflow-type: tm+mt
 source-wordcount: '2782'
 ht-degree: 1%
